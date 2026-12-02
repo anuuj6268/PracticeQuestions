@@ -1,25 +1,22 @@
 class Solution {
-    public boolean isPalindrome(String str) {
-        String result = str.replaceAll("[^a-zA-Z0-9]", "");
-        String finalResult = result.replaceAll(" ","");
-        String laster =   finalResult.toLowerCase();
-
-
-
-
-        
-        char[] arr = laster.toCharArray();
-        int first = 0;
-        int last = arr.length-1;
-    while(first<last){
-   if(arr[first]==arr[last]){
-    last--;
-    first++;
-   }  
-   else{
-    return false;
-   }
-}
-return true;
+    public boolean isPalindrome(String s) {
+        int left = 0;
+        int right = s.length()-1;
+        while(left<right){
+            if(!Character.isLetterOrDigit(s.charAt(left))){
+                left++;
+                continue;
+            }
+            else if(!Character.isLetterOrDigit(s.charAt(right))){
+                right--;
+                continue;
+            }
+         else if(Character.toLowerCase(s.charAt(left))!=Character.toLowerCase(s.charAt(right))){
+            return false;
+         }
+     left++;
+     right--;
+        }
+    return true;
     }
 }
