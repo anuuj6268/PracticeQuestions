@@ -1,21 +1,14 @@
 class Solution {
-    public int removeDuplicates(int[] arr) {
-        if(arr.length==0) return 0;
-
-        int lefty = 0;
-        int right = 1;
-        while(right<arr.length){
-            if(arr[lefty]==arr[right]){
-                right++;
+    public int removeDuplicates(int[] nums) {
+        int i = 0;
+        int j = 1;
+        while(j<nums.length){
+            if(nums[i]!=nums[j]){
+                i++;
+                nums[i] = nums[j];
             }
-            else{
-                lefty++;
-                arr[lefty] = arr[right];
-                right++;
-            }
+        j++;
         }
-
-
-return lefty+1;
+        return i+1;
     }
 }
