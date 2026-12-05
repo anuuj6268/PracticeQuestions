@@ -28,6 +28,7 @@ To Improve my logic building & contains the concepts that i learn
 | [0189-rotate-array](https://github.com/anuuj6268/PracticeQuestions/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/anuuj6268/PracticeQuestions/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/anuuj6268/PracticeQuestions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/anuuj6268/PracticeQuestions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/anuuj6268/PracticeQuestions/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/anuuj6268/PracticeQuestions/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -48,6 +49,7 @@ To Improve my logic building & contains the concepts that i learn
 | [0169-majority-element](https://github.com/anuuj6268/PracticeQuestions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/anuuj6268/PracticeQuestions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anuuj6268/PracticeQuestions/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anuuj6268/PracticeQuestions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0922-sort-array-by-parity-ii](https://github.com/anuuj6268/PracticeQuestions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/anuuj6268/PracticeQuestions/tree/master/0977-squares-of-a-sorted-array) |
@@ -72,6 +74,7 @@ To Improve my logic building & contains the concepts that i learn
 | [0169-majority-element](https://github.com/anuuj6268/PracticeQuestions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/anuuj6268/PracticeQuestions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anuuj6268/PracticeQuestions/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anuuj6268/PracticeQuestions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/anuuj6268/PracticeQuestions/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/anuuj6268/PracticeQuestions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -159,6 +162,7 @@ To Improve my logic building & contains the concepts that i learn
 | ------- |
 | [0136-single-number](https://github.com/anuuj6268/PracticeQuestions/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/anuuj6268/PracticeQuestions/tree/main/0191-number-of-1-bits/) | Easy |
+| [0268-missing-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
@@ -167,6 +171,7 @@ To Improve my logic building & contains the concepts that i learn
 | [0150-evaluate-reverse-polish-notation](https://github.com/anuuj6268/PracticeQuestions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/anuuj6268/PracticeQuestions/tree/main/0189-rotate-array/) | Medium |
 | [0258-add-digits](https://github.com/anuuj6268/PracticeQuestions/tree/main/0258-add-digits/) | Easy |
+| [0268-missing-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/anuuj6268/PracticeQuestions/tree/main/0326-power-of-three/) | Easy |
 | [2235-add-two-integers](https://github.com/anuuj6268/PracticeQuestions/tree/main/2235-add-two-integers/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/2769-find-the-maximum-achievable-number) |
@@ -194,6 +199,7 @@ To Improve my logic building & contains the concepts that i learn
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anuuj6268/PracticeQuestions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anuuj6268/PracticeQuestions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/anuuj6268/PracticeQuestions/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/anuuj6268/PracticeQuestions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anuuj6268/PracticeQuestions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0704-binary-search](https://github.com/anuuj6268/PracticeQuestions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/anuuj6268/PracticeQuestions/tree/master/1004-max-consecutive-ones-iii) |
