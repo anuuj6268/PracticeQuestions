@@ -1,10 +1,13 @@
 class Solution {
-    public int missingNumber(int[] num) {
-       Arrays.sort(num); 
-    for(int i = 0;i<num.length;i++){
-        if(num[i]!=i)
-        return i;
-    }
-    return num.length;
+    public int missingNumber(int[] nums) {
+        Arrays.sort(nums);
+        int ans = nums.length;
+        for(int i = 0;i<nums.length;i++){
+            if(nums[i]!=i){
+                ans = i;
+                break;
+            }
+        }
+        return ans;
     }
 }
